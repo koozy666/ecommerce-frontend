@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrito - Ropa Alternativa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS por CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Ropa Alterna</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <!-- Aquí marcamos carrito como activo -->
+              <a class="nav-link active" aria-current="page" href="carrito.html">Carrito</a>
+            </li>
+          </ul>
+
+          <div class="d-flex">
+            <a href="carrito.html" class="btn btn-outline-light position-relative" aria-label="Ir al carrito">
+              Carrito
+              <span id="cart-count" class="badge bg-danger ms-1">
+                0
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-4">
+    <section class="container">
+      <header class="mb-4">
+        <h1 class="h3">Carrito de compras</h1>
+        <p class="text-muted">
+          Aquí puedes ver un resumen de las prendas que agregaste. Este carrito es solo de práctica, no hay compras reales.
+        </p>
+      </header>
+
+      <!-- Tabla del carrito -->
+      <div class="table-responsive mb-3">
+        <table class="table align-middle table-dark table-striped">
+          <thead>
+            <tr>
+              <th scope="col">Producto</th>
+              <th scope="col">Precio</th>
+              <th scope="col">Cantidad</th>
+              <th scope="col">Subtotal</th>
+              <th scope="col" class="text-center">Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="cart-table-body">
+            <!-- Las filas del carrito se generan desde app.js -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Total y acciones del carrito -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3">
+        <div>
+          <p class="fs-5">
+            Total: <span id="cart-total">$0</span>
+          </p>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="index.html" class="btn btn-outline-secondary">Seguir mirando ropa</a>
+          <button id="clear-cart" class="btn btn-danger">Vaciar carrito</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-light mt-5">
+    <div class="container py-3">
+      <p class="mb-0">Gracias por visitar esta tienda de prueba. Recuerda que no se hacen envíos reales.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JS propio -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

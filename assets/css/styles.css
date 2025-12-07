@@ -1,0 +1,102 @@
+body {
+  background-color: #111 !important;
+  color: #eee !important;
+}
+
+.zoom-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.zoom-main-img {
+  max-width: 60%;
+  cursor: crosshair;
+}
+
+.zoom-box {
+  width: 200px;
+  height: 200px;
+  border: 1px solid #444;
+  background-color: #000;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 300% auto; /* mismo zoom que en JS */
+}
+
+.thumb-row {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.thumb-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border: 1px solid transparent;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.thumb-img.active-thumb {
+  border-color: #e63946;
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .zoom-layout {
+    flex-direction: column;
+  }
+
+  .zoom-main-img {
+    max-width: 100%;
+  }
+
+  .zoom-box {
+    width: 100%;
+    height: 200px;
+  }
+}
+
+#product-detail,
+.zoom-layout,
+.zoom-main-wrapper {
+  background-color: #111 !important;
+}
+
+/* Fuerzo las cards a fondo oscuro y bordes oscuros */
+.card,
+.card-body {
+  background-color: #1b1b1b !important;
+  color: #f5f5f5 !important;
+  border-color: #333 !important;
+}
+
+/* Por si hay alguna card especial de Bootstrap que meta fondo blanco */
+.card img {
+  background-color: transparent !important;
+}
+
+/* Hace que toda la página use un layout de columna */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main crece y empuja el footer hacia abajo */
+main {
+  flex: 1 0 auto;
+}
+
+/* Footer queda abajo sin pegarse visualmente */
+footer {
+  flex-shrink: 0;
+}
